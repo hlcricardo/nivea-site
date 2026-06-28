@@ -1,0 +1,9 @@
+Coloque a foto profissional da Nívea AQUI, dentro desta pasta "img".
+
+- Nome do arquivo: nivea.jpg  (exatamente esse nome, tudo minúsculo)
+- Formato: JPG ou WEBP
+- Proporção ideal: vertical 4:5  (ex.: 800 x 1000 pixels)
+- Peso recomendado: abaixo de 400 KB
+
+Assim que o arquivo "nivea.jpg" estiver nesta pasta, ele aparece
+sozinho na seção "Sobre" do site, no lugar do placeholder.
